@@ -56,7 +56,7 @@ Once these are set, the Analyst can then use them as needed.
 
 ## Analyst
 
-Analysts generally focus on scans, reports and dashboards. THIS NEEDS SOME MORE SENTENCES. ANYWAY, HERE'S SOME CODE.
+Analysts generally focus on scans, reports and dashboards.
 
 ```powershell
 # Run the STIG scan
