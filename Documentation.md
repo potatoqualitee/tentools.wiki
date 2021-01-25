@@ -59,7 +59,7 @@ Once these are set, the Analyst can then use them as needed.
 Analysts generally focus on scan results, reports and dashboards.
 
 
-# Ease
+# Simplified deployment
 
 If you hold all three roles, you can deploy your entire environment in one simple command called `Start-TNDeploy`. This wrapper command accepts input from a JSON file with all of your configuration values, such as the one below.
 
