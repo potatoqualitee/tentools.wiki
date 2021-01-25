@@ -18,7 +18,7 @@ With over 100 commands, the scope of this project touches on multiple roles, inc
 
 When a new server is deployed, there are a number of steps that must be executed before the server is ready to perform scans and generate reports.
 
-While tentools does not help automate the installation of services, it does help systems engineers automate the deployment of tenable.sc, which tends to be a multi-hour process.
+While tentools does not help automate the installation of services, it does help systems engineers automate the deployment of tenable.sc, which can be a multi-hour process.
 
 * Creates the initial administrator account and sets the license
 * Sets appropriate CA and web server certificates
@@ -34,24 +34,34 @@ While tentools does not help automate the installation of services, it does help
   * Repositories
   * Dashboards
 
-Once these are created, the security manager can then begin setting up their stuff.
+Once these are created, the security manager can then begin setting up their environment.
 
 ## Security Manager
 
-What up
+Security Managers are basically the administrators of the organization and performs a majority of the tasks.
 
-  * 
-  * 
-  * 
-  * 
-  * 
-  * 
+* Create Report Attributes, such as those required by DISA and eMASS
+* Import policies, such ACAS policies
+* Import reports
+* Import audit files
+* Import dashboards
+* Import assets
+* Create scans with the required:
+  * repository
+  * policy
+  * targets
+  * credentials
+
+Once these are set, the Analyst can then use them as needed.
 
 ## Analyst
 
+Analysts generally focus on scan results, reports and dashboards.
+
+
 # Ease
 
-Basically a JSON file.
+If you hold all three roles, you can deploy your entire environment in one simple command called `Start-TNDeploy`. This wrapper command accepts input from a JSON file with all of your configuration values, such as the one below.
 
 ```json
 {
@@ -102,6 +112,12 @@ Basically a JSON file.
 ```
 
 To create a well-stocked deployment, just add that to a JSON file, then pipe that file to `Start-TNDeploy`.
+
+```powershell
+Get-Content C:\github\demo.json | ConvertFrom-Json | Start-TNDeploy
+```
+
+After entering all of the required passwords for your accounts, sit back and let PowerShell take care of the rest.
 
 <div align="center">
   <a href="https://user-images.githubusercontent.com/8278033/105720012-3acdec00-5f23-11eb-85f1-398a661588fe.mp4"><img src="https://user-images.githubusercontent.com/8278033/105724894-a1093d80-5f28-11eb-8e5c-7a24deff6c82.png" alt="Start-TNDeploy demo" target="new"></a>
