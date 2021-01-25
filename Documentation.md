@@ -12,7 +12,7 @@ If important changes are required on short notice, addressing them quickly becom
 
 # Roles
 
-With over 100 commands, the scope of this project touches on multiple roles, including the **Systems Engineer** that sets up ACAS, the **Security Manager** that manages the organizational tasks, and the **Analyst** that uses the results of scans and reports and uploads them to centralized repositories.
+With over 100 commands, the scope of this project touches on multiple roles, including the **Systems Engineer** that sets up the system and services, the **Security Manager** that manages the organizational tasks, and the **Analyst** that uses the results of scans and reports and uploads them to centralized repositories.
 
 ## Systems Engineer
 
