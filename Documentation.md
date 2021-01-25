@@ -150,3 +150,5 @@ SecurityManager   : secman
 ServerType        : tenable.sc
 Status            : Success
 ```
+
+From here, you can run the necessary scans and export the reports for eMASS.
