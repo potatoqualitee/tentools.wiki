@@ -1,29 +1,45 @@
-tentools is PowerShell module automates tenable.sc and Nessus.
+tentools is PowerShell module that automates tenable.sc and Nessus tasks. 
+
+
 
 ## Purpose
 
-This multi-purpose tool helps organizations save a ton of time. The ultimate goal is to turn time-intensive, recurring tasks into scheduled tasks with minimal involvement.
+The ultimate goal is to turn time-intensive, recurring tasks into scheduled tasks with minimal involvement. By removing the requirement to click through the ACAS website, a ton of possibilities.
 
 ## Roles
+
+With over 100 commands, the scope of this project touches on multiple roles, including the Systems Engineer that sets up ACAS, the Security Manager that manages the organizational stuff, and the Analyst that uses the results of stuff.
 
 ### Systems Engineer
 
 When a new server is deployed, the following must occur.
 
-While tentools does not help automate the installation of services, it does help systems engineers automate the deployment of tenable.sc.
+While tentools does not help automate the installation of services, it does help systems engineers automate the deployment of tenable.sc, which tends to be a multi-hour process.
 
 * Creates the initial administrator account and sets the license
 * Sets appropriate CA and web server certificates
 * Can create and manage the following en masse:
   * Organizations
+  * Users
   * Credentials
-  * 
-  * 
-  * 
-  * 
+  * Audit files
+  * Credentials
+  * Policies
+  * Scanners
+  * Scan Zones
+  * Repositories
+  * Dashboards
+
 
 ### Security Manager
 
 What up
+
+  * 
+  * 
+  * 
+  * 
+  * 
+  * 
 
 ### Analyst
