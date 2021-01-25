@@ -124,3 +124,29 @@ After entering all of the required passwords for your accounts, sit back and let
 <div align="center">
   <a href="https://user-images.githubusercontent.com/8278033/105720012-3acdec00-5f23-11eb-85f1-398a661588fe.mp4"><img src="https://user-images.githubusercontent.com/8278033/105724894-a1093d80-5f28-11eb-8e5c-7a24deff6c82.png" alt="Start-TNDeploy demo" target="new"></a>
 </div>
+
+That last frame was basically this:
+
+```powershell
+ServerUri         : securitycenter:443
+AuditPolicy       : {DISA STIG MSSQL 2012 Database v1r20, DISA STIG MSSQL 2012 Instance-DB v1r20, DISA STIG MSSQL 2012 Instance-OS v1r20, DISA STIG MSSQL 2014 Database v1r6...}
+ComputerName      : securitycenter
+DISADetailedASR   : DISA ASR
+ImportedAsset     : {BPG 5.4 - Bad, No Auth Attempted, BPG 5.4 - Bad, Error, - CMRS Daily Publishing, BPG 5.4 - Endpoint No Agent Differential Scan...}
+ImportedAudit     : {DISA STIG MSSQL 2012 Database v1r20, DISA STIG MSSQL 2012 Instance-DB v1r20, DISA STIG MSSQL 2012 Instance-OS v1r20, DISA STIG MSSQL 2014 Database v1r6...}
+ImportedDashboard : Acme Scan Summary
+ImportedPolicy    : {Acme - Agent Differential Scan Policy (DRAFT), Acme - Agent Scan BPG, Acme - Configuration (STIG) Scan, Acme - Malware Scan...}
+ImportedReport    : Test Import File
+IpRange           : 192.168.100.0/24
+Organization      : Acme
+ReportAttribute   : DISA
+Repository        : {Vulnerabilities, Audits}
+ScanCredential    : {Windows Scanner Account, Linux Scanner Account, SQL Server sqladmin account}
+Scanner           : localhost
+ScannerCredential : admin
+Scans             : {Acme - Agent Differential Scan Policy (DRAFT), Acme - Agent Scan BPG, Acme - Configuration (STIG) Scan, Acme - Malware Scan...}
+ScanZone          : All Computers
+SecurityManager   : secman
+ServerType        : tenable.sc
+Status            : Success
+```
