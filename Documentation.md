@@ -56,10 +56,14 @@ Once these are set, the Analyst can then use them as needed.
 
 ## Analyst
 
-Analysts generally focus on scan results, reports and dashboards.
+Analysts generally focus on scans, reports and dashboards. THIS NEEDS SOME MORE SENTENCES. ANYWAY, HERE'S SOME CODE.
 
-PICS AND CODE GO HERE
-
+```powershell
+# Run the STIG scan
+Get-TNScan -Name 'DISA STIG MSSQL 2012 Database v1r20' | Start-TNScan -Wait
+# Export the zip to upload to eMASS
+Get-TNReport -Name 'DISA ASR' | Start-TNReport -Wait | Save-TNReportResult -Path C:\temp
+```
 
 # Simplified deployment
 
