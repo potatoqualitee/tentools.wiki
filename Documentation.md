@@ -152,3 +152,10 @@ Status            : Success
 ```
 
 From here, you can run the necessary scans and export the reports for eMASS.
+
+```powershell
+# Run the STIG scan
+Get-TNScan -Name 'DISA STIG MSSQL 2012 Database v1r20' | Start-TNScan -Wait
+# Export the zip to upload to eMASS
+Get-TNReport -Name 'DISA ASR' | Start-TNReport -Wait | Save-TNReportResult -Path C:\temp
+```
