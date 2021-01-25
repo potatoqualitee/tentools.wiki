@@ -96,8 +96,6 @@ Basically a JSON file.
 }
 ```
 
-Then 
-
 <div align="center">
-  <a href="https://user-images.githubusercontent.com/8278033/105720012-3acdec00-5f23-11eb-85f1-398a661588fe.mp4"><img src="https://user-images.githubusercontent.com/8278033/105719347-79af7200-5f22-11eb-84b9-8c7fd625b240.png" alt="Start-TNDeploy demo" target=_blank></a>
+  <a href="https://user-images.githubusercontent.com/8278033/105720012-3acdec00-5f23-11eb-85f1-398a661588fe.mp4"><img src="https://user-images.githubusercontent.com/8278033/105724894-a1093d80-5f28-11eb-8e5c-7a24deff6c82.png" alt="Start-TNDeploy demo" target="new"></a>
 </div>
