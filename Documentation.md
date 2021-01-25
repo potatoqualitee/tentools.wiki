@@ -1,22 +1,22 @@
 tentools is PowerShell module that automates tenable.sc and Nessus tasks. 
 
-## Purpose
+# Purpose
 
-One goal is to turn time-intensive, recurring tasks into fast, repeatable tasks with minimal user involvement. Removing the requirement to click through the tenable.sc / ACAS website **reduces human-error** and can help **standardize processes** by encouraging the reuse of configuration files that can be stored in source control. 
+One goal is to turn time-intensive, recurring tasks into fast, repeatable tasks with minimal user involvement. Removing the requirement to click through the tenable.sc server webpages **reduces human-error** and can help **standardize processes** by encouraging the reuse of configuration files that can be stored in source control. 
 
-<p align="center"><img align="center" src="https://user-images.githubusercontent.com/8278033/105721455-e0ce2600-5f24-11eb-965a-0e45bb7c3146.png"></p>
+<p align="center"><img align="center" src="https://user-images.githubusercontent.com/8278033/105730891-1d068400-5f2f-11eb-8ca1-1e12d8b58e7d.gif"></p>
 
 Automating tenable.sc deployments also results in **higher quality** deployments, as upfront consideration is required, then saved to a configuration file that can be **reused** in future deployments. When a process is easy and simplified, people will be more willing to follow it.
 
 If important changes are required on short notice, addressing them quickly becomes possible. This also leads to a **more secure** deployment, as updating becomes much easier and more predictable, which can also lead to less downtime.
 
-## Roles
+# Roles
 
-With over 100 commands, the scope of this project touches on multiple roles, including the Systems Engineer that sets up ACAS, the Security Manager that manages the organizational stuff, and the Analyst that uses the results of stuff.
+With over 100 commands, the scope of this project touches on multiple roles, including the **Systems Engineer** that sets up ACAS, the **Security Manager** that manages the organizational tasks, and the **Analyst** that uses the results of scans and reports and uploads them to centralized repositories.
 
-### Systems Engineer
+## Systems Engineer
 
-When a new server is deployed, the following must occur.
+When a new server is deployed, there are a number of steps that must be executed before the server is ready to perform scans and generate reports.
 
 While tentools does not help automate the installation of services, it does help systems engineers automate the deployment of tenable.sc, which tends to be a multi-hour process.
 
@@ -34,8 +34,9 @@ While tentools does not help automate the installation of services, it does help
   * Repositories
   * Dashboards
 
+Once these are created, the security manager can then begin setting up their stuff.
 
-### Security Manager
+## Security Manager
 
 What up
 
@@ -46,9 +47,9 @@ What up
   * 
   * 
 
-### Analyst
+## Analyst
 
-## Ease
+# Ease
 
 Basically a JSON file.
 
@@ -99,6 +100,8 @@ Basically a JSON file.
     ]
 }
 ```
+
+To create a well-stocked deployment, just add that to a JSON file, then pipe that file to `Start-TNDeploy`.
 
 <div align="center">
   <a href="https://user-images.githubusercontent.com/8278033/105720012-3acdec00-5f23-11eb-85f1-398a661588fe.mp4"><img src="https://user-images.githubusercontent.com/8278033/105724894-a1093d80-5f28-11eb-8e5c-7a24deff6c82.png" alt="Start-TNDeploy demo" target="new"></a>
