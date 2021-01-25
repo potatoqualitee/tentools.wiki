@@ -123,7 +123,7 @@ To create a well-stocked deployment, just add that to a JSON file, then pipe tha
 Get-Content C:\github\demo.json | ConvertFrom-Json | Start-TNDeploy
 ```
 
-After entering all of the required passwords for your accounts, sit back and let PowerShell take care of the rest as seen in the video below. 
+After entering all of the required passwords for your accounts (administrator, security manager, nessus scanner, scan credentials), sit back and let PowerShell take care of the rest as seen in the video below. 
 
 <div align="center">
   <a href="https://user-images.githubusercontent.com/8278033/105759670-fc4f2600-5f50-11eb-86fc-eea0242edc90.mp4"><img src="https://user-images.githubusercontent.com/8278033/105724894-a1093d80-5f28-11eb-8e5c-7a24deff6c82.png" alt="Start-TNDeploy demo" target="new"></a>
