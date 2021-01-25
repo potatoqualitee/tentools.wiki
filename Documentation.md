@@ -125,7 +125,7 @@ After entering all of the required passwords for your accounts, sit back and let
   <a href="https://user-images.githubusercontent.com/8278033/105720012-3acdec00-5f23-11eb-85f1-398a661588fe.mp4"><img src="https://user-images.githubusercontent.com/8278033/105724894-a1093d80-5f28-11eb-8e5c-7a24deff6c82.png" alt="Start-TNDeploy demo" target="new"></a>
 </div>
 
-That last frame was basically this:
+That last frame was basically this result, which shows how the tenable.sc has been fully stocked:
 
 ```powershell
 ServerUri         : securitycenter:443
