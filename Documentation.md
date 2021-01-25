@@ -58,6 +58,8 @@ Once these are set, the Analyst can then use them as needed.
 
 Analysts generally focus on scan results, reports and dashboards.
 
+PICS AND CODE GO HERE
+
 
 # Simplified deployment
 
