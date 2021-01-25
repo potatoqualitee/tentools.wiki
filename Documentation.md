@@ -43,3 +43,53 @@ What up
   * 
 
 ### Analyst
+
+## Ease
+
+```json
+{
+    "ComputerName": "securitycenter",
+    "ServerType": "tenable.sc",
+    "AdministratorCredential": "admin",
+    "Scanner": "localhost",
+    "ScannerCredential": "admin",
+    "Repository": [
+        "Vulnerabilities",
+        "Audits"
+    ],
+    "Organization": "Acme",
+    "SecurityManagerCredential": "secman",
+    "IpRange": "192.168.100.0/24",
+    "PolicyFilePath": "C:\\sc\\scan_policies",
+    "AuditFilePath": "C:\\sc\\portal_audits\\Database\\DISA*MSSQL*",
+    "DashboardFilePath": "C:\\sc\\dashboards",
+    "AssetFilePath": "C:\\sc\\asset_lists",
+    "ReportFilePath": "C:\\sc\\reports",
+    "ScanZone": "All Computers",
+    "ScanCredentialHash": [
+        {
+            "Credential": "ad\\nessus",
+            "Name": "Windows Scanner Account",
+            "Type": "windows",
+            "AuthType": "password"
+        },
+        {
+            "Credential": "acasaccount",
+            "PrivilegeEscalation": "sudo",
+            "Name": "Linux Scanner Account",
+            "Type": "ssh",
+            "AuthType": "password"
+        },
+        {
+            "Credential": "sa",
+            "Name": "SQL Server sqladmin account",
+            "CredentialHash": {
+                "SQLServerAuthType": "SQL",
+                "dbType": "SQL Server"
+            },
+            "Type": "database",
+            "AuthType": "password"
+        }
+    ]
+}
+```
