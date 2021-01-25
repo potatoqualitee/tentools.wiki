@@ -46,6 +46,8 @@ What up
 
 ## Ease
 
+Basically a JSON file.
+
 ```json
 {
     "ComputerName": "securitycenter",
