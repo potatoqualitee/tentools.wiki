@@ -2,9 +2,13 @@ tentools is PowerShell module that automates tenable.sc and Nessus tasks.
 
 ## Purpose
 
-The ultimate goal is to turn time-intensive, recurring tasks into scheduled tasks with minimal involvement. By removing the requirement to click through the ACAS website, a ton of possibilities.
+One goal is to turn time-intensive, recurring tasks into fast, repeatable tasks with minimal user involvement. Removing the requirement to click through the tenable.sc / ACAS website **reduces human-error** and can help **standardize processes** by encouraging the reuse of configuration files that can be stored in source control. 
 
-<center><img align="center" src="https://user-images.githubusercontent.com/8278033/105721455-e0ce2600-5f24-11eb-965a-0e45bb7c3146.png"></center>
+<p align="center"><img align="center" src="https://user-images.githubusercontent.com/8278033/105721455-e0ce2600-5f24-11eb-965a-0e45bb7c3146.png"></p>
+
+Automating tenable.sc deployments also results in **higher quality** deployments, as upfront consideration is required, then saved to a configuration file that can be **reused** in future deployments. When a process is easy and simplified, people will be more willing to follow it.
+
+If important changes are required on short notice, addressing them quickly becomes possible. This also leads to a **more secure** deployment, as updating becomes much easier and more predictable, which can also lead to less downtime.
 
 ## Roles
 
