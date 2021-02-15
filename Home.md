@@ -163,3 +163,71 @@ Get-TNScan -Name 'DISA STIG MSSQL 2012 Database v1r20' | Start-TNScan -Wait
 # Export the zip to upload to eMASS
 Get-TNReport -Name 'DISA ASR' | Start-TNReport -Wait | Save-TNReportResult -Path C:\temp
 ```
+
+
+
+
+
+
+
+
+
+
+
+# Linux deployment
+
+tentools also works on PowerShell (pwsh) on Linux. Here is an example:
+
+```json
+{
+    "ComputerName": "securitycenter",
+    "ServerType": "tenable.sc",
+    "AdministratorCredential": "admin",
+    "Scanner": "localhost",
+    "ScannerCredential": "admin",
+    "Repository": [
+        "Vulnerabilities",
+        "Audits"
+    ],
+    "Organization": "Acme",
+    "SecurityManagerCredential": "secman",
+    "IpRange": "192.168.100.0/24",
+    "PolicyFilePath": "/mnt/c/sc/scan_policies",
+    "AuditFilePath": "/mnt/c/sc/portal_audits/Database/DISA*MSSQL*",
+    "DashboardFilePath": "/mnt/c/sc/dashboards",
+    "AssetFilePath": "/mnt/c/sc/asset_lists",
+    "ReportFilePath": "/mnt/c/sc/reports",
+    "ScanZone": "All Computers",
+    "ScanCredentialHash": [
+        {
+            "Credential": "ad/nessus",
+            "Name": "Windows Scanner Account",
+            "Type": "windows",
+            "AuthType": "password"
+        },
+        {
+            "Credential": "acasaccount",
+            "PrivilegeEscalation": "sudo",
+            "Name": "Linux Scanner Account",
+            "Type": "ssh",
+            "AuthType": "password"
+        },
+        {
+            "Credential": "sa",
+            "Name": "SQL Server sqladmin account",
+            "CredentialHash": {
+                "SQLServerAuthType": "SQL",
+                "dbType": "SQL Server"
+            },
+            "Type": "database",
+            "AuthType": "password"
+        }
+    ]
+}
+```
+
+And now, you can get the contents of the JSON file then pipe that file to `Start-TNDeploy`.
+
+```powershell
+Get-Content /mnt/c/github/linux.json | ConvertFrom-Json | Start-TNDeploy
+```
