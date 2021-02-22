@@ -72,7 +72,6 @@ If you hold all three roles, you can deploy your entire environment in one simpl
 ```json
 {
     "ComputerName": "securitycenter",
-    "ServerType": "tenable.sc",
     "AdministratorCredential": "admin",
     "Scanner": "localhost",
     "ScannerCredential": "admin",
@@ -181,7 +180,6 @@ tentools also works on PowerShell (pwsh) on Linux. Here is an example:
 ```json
 {
     "ComputerName": "securitycenter",
-    "ServerType": "tenable.sc",
     "AdministratorCredential": "admin",
     "Scanner": "localhost",
     "ScannerCredential": "admin",
